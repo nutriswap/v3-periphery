@@ -1,5 +1,13 @@
-artifacts/
+# Dependencies
+node_modules/
+
+# Cache & temp
 cache/
 crytic-export/
-node_modules/
 typechain/
+
+# Keep contract artifacts (needed by SDKs & external projects)
+!artifacts/contracts/**/*.json
+
+# Ignore debug artifacts only
+artifacts/**/*.dbg.json

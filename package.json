@@ -1,20 +1,20 @@
 {
-  "name": "@uniswap/v3-periphery",
-  "description": "🎚 Peripheral smart contracts for interacting with Uniswap V3",
+  "name": "@nutriswap/v3-periphery",
+  "description": "🎚 Peripheral smart contracts for interacting with Nutriswap V3",
   "license": "GPL-2.0-or-later",
   "publishConfig": {
     "access": "public"
   },
   "version": "1.4.4",
-  "homepage": "https://uniswap.org",
+  "homepage": "https://nutriswap.link",
   "keywords": [
-    "uniswap",
+    "nutriswap",
     "periphery",
     "v3"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Uniswap/uniswap-v3-periphery"
+    "url": "https://github.com/Nutriswap/nutriswap-v3-periphery"
   },
   "files": [
     "contracts/base",
@@ -29,10 +29,10 @@
     "node": ">=10"
   },
   "dependencies": {
+    "@nutriswap/lib": "git+https://github.com/nutriswap/solidity-lib.git#main",
+    "@nutriswap/v2-core": "git+https://github.com/nutriswap/v2-core.git#main",
+    "@nutriswap/v3-core": "git+https://github.com/nutriswap/v3-core.git#main",
     "@openzeppelin/contracts": "3.4.2-solc-0.7",
-    "@uniswap/lib": "^4.0.1-alpha",
-    "@uniswap/v2-core": "^1.0.1",
-    "@uniswap/v3-core": "^1.0.0",
     "base64-sol": "1.0.1"
   },
   "devDependencies": {
